@@ -1,0 +1,83 @@
+
+
+.camera-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 30px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  max-width: 650px;
+  margin: 0 auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.camera-title {
+  color: #333;
+  margin: 0;
+  font-size: 24px;
+}
+
+.button-group {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  padding: 10px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Efeito ao clicar no botão */
+.btn:active {
+  transform: scale(0.95);
+}
+
+.btn-start {
+  background-color: #4CAF50;
+  color: white;
+  box-shadow: 0 4px 6px rgba(76, 175, 80, 0.3);
+}
+
+.btn-start:hover {
+  background-color: #45a049;
+}
+
+.btn-stop {
+  background-color: #f44336;
+  color: white;
+  box-shadow: 0 4px 6px rgba(244, 67, 54, 0.3);
+}
+
+.btn-stop:hover {
+  background-color: #da190b;
+}
+
+.error-message {
+  color: #d32f2f;
+  background-color: #ffebee;
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: 1px solid #ffcdd2;
+  font-weight: 500;
+  text-align: center;
+  width: 100%;
+  max-width: 500px;
+}
+
+.video-feed {
+  width: 100%;
+  max-width: 600px;
+  background-color: #111;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transform: scaleX(-1); 
+  object-fit: cover;
+}
